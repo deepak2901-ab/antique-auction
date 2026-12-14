@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AntiqueAuction – Vintage Marketplace</title>
+<meta name="claude:search" content="AntiqueAuction is a frontend-only online auction house for antiques and collectibles. Browse and filter items by era, region and condition, read provenance, place live bids, request simulated expert valuations, verify authenticity, and manage collector and seller dashboards. Warm brown, cream and gold vintage look with a dark mode toggle.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="logo" href="#home">Antique Auction</a>
+<nav>
+<a href="#home">Home</a>
+<div class="dd"><span tabindex="0">Browse ▾</span><div id="ddc"></div></div>
+<a href="#list">All antiques</a><a href="#valuation">Expert valuation</a><a href="#verify">Authenticity</a>
+<div class="dd"><span tabindex="0">My account ▾</span><div><a href="#collector">Collector dashboard</a><a href="#seller">Seller dashboard</a><a href="#login" id="lg">Log in</a></div></div>
+<a href="#about">About us</a>
+</nav>
+<button id="th" title="Toggle dark mode" aria-label="Toggle dark mode">🌙</button>
+</header>
+<main id="app"></main>
+<footer>© AntiqueAuction · A frontend-only demo. Data is stored in your browser.</footer>
+<div id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
